@@ -1,6 +1,6 @@
 # Turtlebot3-Inastallation
 
-### In order to install tutrlebot3 first you need to intsall ROS on Ubunto.
+### In order to install tutrlebot3 first you need to intsall ROS on Ubuntu.
  
 Open new terminal, then follow these steps:
  
