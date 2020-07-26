@@ -47,9 +47,13 @@ Go to the bottom of the file and wirte these two lines:
   `$ cd ~/catkin_ws && catkin_make`
   
 _Now you have successfully install turtlebot3 simualtion tool!_
+
+***
+
   
   ### To launch the robot using RViz use the following commands:
 
+The RViz is a fake node method which is suitable for testing robot model and movement, but it can not use sensors.
 
 You need to source your directory every time you want to run the simulator. 
 
@@ -65,4 +69,20 @@ You need to source your directory every time you want to run the simulator.
 
   for the instruction keys follow the commands shown in the terminal. 
   
-  
+
+***
+
+### To launch the robot using Gazebo use the following commands:
+
+Gazebo which can use sensors such as IMU, LDS, and camera in the simulation will help using SLAM (Simultaneous Localization And Mapping) and navigation tests with the robot.
+
+Open new terminal:
+
+`$ source ~/catkin_ws/devel/setup.bash`
+
+`$ export TURTLEBOT3_MODEL=burger`
+
+`$ roslaunch turtlebot3_gazebo turtlebot3_empty_wold.launch `
+
+To launch an empty world.
+
